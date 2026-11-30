@@ -1,0 +1,16 @@
+[project]
+name = "sentinela-logs"
+version = "1.0.0"
+description = "Detecção de anomalias em logs de acesso SSH e web, com painel em Streamlit."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
