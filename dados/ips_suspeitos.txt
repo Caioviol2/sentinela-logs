@@ -1,0 +1,9 @@
+# Lista de IPs e redes suspeitas (exemplo).
+# Um por linha; aceita redes em CIDR. Linhas com # são comentários.
+#
+# Em uso real, esta lista viria de fontes de inteligência de ameaças
+# (ex.: listas públicas de bloqueio, AbuseIPDB). Os endereços abaixo são de
+# faixas reservadas para documentação (RFC 5737) e não pertencem a ninguém.
+
+192.0.2.66
+192.0.2.128/25
